@@ -122,8 +122,8 @@ gsutil ls gs://hartwig-oapaper-celllines/COLO829/wgs/illumina_novaseq6000/bwa/tn
 Local paths must be **absolute** — `~` is not expanded, so a value like `~/oapaper-data` fails
 with `FileNotFoundError`.
 
-Inputs are staged into a local cache under `data/`, and figures are written to `figures/`. Both
-directories are git-ignored and created on first run, so a fresh clone contains no data.
+Inputs are cached under `data/` and figures are written to `figures/`. Both are git-ignored.
+To re-download a notebook's inputs, delete `data/<notebook>/`.
 
 ### COMPAR output
 
